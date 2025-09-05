@@ -1,0 +1,23 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "baseUrl": ".",
+
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["@intlify/unplugin-vue-i18n/messages"]
+  },
+  "include": [
+    "src/types/env.d.ts",
+    "src/**/*",
+    "src/**/*.vue",
+    "src/**/*.d.ts",
+    "src/types/auto-imports.d.ts",
+    "src/types/business.d.ts",
+    "src/types/components.d.ts",
+    "public"
+  ],
+  "exclude": ["src/**/__tests__/*"]
+}

@@ -1,0 +1,790 @@
+data: {"type": "status", "data": "🧠 正在分析用户意图..."}
+
+data: {"type": "status", "data": "✅ 意图识别完成"}
+
+data: {"type": "status", "data": "🔍 正在提取参数..."}
+
+data: {"type": "status", "data": "✅ 参数提取完成"}
+
+data: {"type": "status", "data": "🔍 正在生成SQL查询..."}
+
+data: {"type": "status", "data": "✅ SQL生成完成"}
+
+data: {"type": "status", "data": "📊 正在查询数据..."}
+
+data: {"type": "status", "data": "✅ 数据查询完成，共获取2条记录"}
+
+data: {"type": "status", "data": "📝 正在生成分析内容..."}
+
+data: {"type": "status", "data": "🤖 正在调用AI模型生成..."}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "###"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "一"}
+
+data: {"type": "content", "data": "、"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "检索"}
+
+data: {"type": "content", "data": "与"}
+
+data: {"type": "content", "data": "问题"}
+
+data: {"type": "content", "data": "作答"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "根据"}
+
+data: {"type": "content", "data": "查询"}
+
+data: {"type": "content", "data": "结果"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "的公司"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "情况"}
+
+data: {"type": "content", "data": "如下"}
+
+data: {"type": "content", "data": "（"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "期"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "当前"}
+
+data: {"type": "content", "data": "查询"}
+
+data: {"type": "content", "data": "时"}
+
+data: {"type": "content", "data": "点"}
+
+data: {"type": "content", "data": "）：\n\n"}
+
+data: {"type": "content", "data": "|"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "城市"}
+
+data: {"type": "content", "data": " |"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "省份"}
+
+data: {"type": "content", "data": " |"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "数量"}
+
+data: {"type": "content", "data": " |\n"}
+
+data: {"type": "content", "data": "|"}
+
+data: {"type": "content", "data": "------"}
+
+data: {"type": "content", "data": "|"}
+
+data: {"type": "content", "data": "------"}
+
+data: {"type": "content", "data": "|"}
+
+data: {"type": "content", "data": "----------"}
+
+data: {"type": "content", "data": "|\n"}
+
+data: {"type": "content", "data": "|"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": " |"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "广东省"}
+
+data: {"type": "content", "data": " |"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": " |\n\n"}
+
+data: {"type": "content", "data": "###"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "二"}
+
+data: {"type": "content", "data": "、"}
+
+data: {"type": "content", "data": "分析"}
+
+data: {"type": "content", "data": "结构"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "####"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "1"}
+
+data: {"type": "content", "data": "."}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "基础"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "概"}
+
+data: {"type": "content", "data": "览"}
+
+data: {"type": "content", "data": "分析"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "当前"}
+
+data: {"type": "content", "data": "查询"}
+
+data: {"type": "content", "data": "结果显示"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "共有"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "家公司"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "全部"}
+
+data: {"type": "content", "data": "集中在"}
+
+data: {"type": "content", "data": "广东省"}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": "在"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "中"}
+
+data: {"type": "content", "data": "占比"}
+
+data: {"type": "content", "data": "100"}
+
+data: {"type": "content", "data": "%，"}
+
+data: {"type": "content", "data": "是该"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "的唯一"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "地"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "样本"}
+
+data: {"type": "content", "data": "量"}
+
+data: {"type": "content", "data": "较小"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "仅"}
+
+data: {"type": "content", "data": "反映"}
+
+data: {"type": "content", "data": "部分"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "企业的"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "情况"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "####"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "."}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "维度"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "与"}
+
+data: {"type": "content", "data": "结构"}
+
+data: {"type": "content", "data": "分析"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "**"}
+
+data: {"type": "content", "data": "区域"}
+
+data: {"type": "content", "data": "维度"}
+
+data: {"type": "content", "data": "分析"}
+
+data: {"type": "content", "data": "**"}
+
+data: {"type": "content", "data": "：\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "省份"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "全部"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "（"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "家"}
+
+data: {"type": "content", "data": "）"}
+
+data: {"type": "content", "data": "位于"}
+
+data: {"type": "content", "data": "广东省"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "城市"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "全部"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "（"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "家"}
+
+data: {"type": "content", "data": "）"}
+
+data: {"type": "content", "data": "集中在"}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "-"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "区域"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "度"}
+
+data: {"type": "content", "data": "极高"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "呈现"}
+
+data: {"type": "content", "data": "单一"}
+
+data: {"type": "content", "data": "城市"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "特征"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "```"}
+
+data: {"type": "content", "data": "ech"}
+
+data: {"type": "content", "data": "art"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "{\""}
+
+data: {"type": "content", "data": "title"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "城市"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "tool"}
+
+data: {"type": "content", "data": "tip"}
+
+data: {"type": "content", "data": "\":{\""}
+
+data: {"type": "content", "data": "trigger"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "axis"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "axis"}
+
+data: {"type": "content", "data": "Pointer"}
+
+data: {"type": "content", "data": "\":{\""}
+
+data: {"type": "content", "data": "type"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "shadow"}
+
+data: {"type": "content", "data": "\""}
+
+data: {"type": "content", "data": "}}"}
+
+data: {"type": "content", "data": ",\""}
+
+data: {"type": "content", "data": "x"}
+
+data: {"type": "content", "data": "Axis"}
+
+data: {"type": "content", "data": "\":{\""}
+
+data: {"type": "content", "data": "type"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "category"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "data"}
+
+data: {"type": "content", "data": "\":"}
+
+data: {"type": "content", "data": "[\""}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": "\"]"}
+
+data: {"type": "content", "data": "}"}
+
+data: {"type": "content", "data": ",\""}
+
+data: {"type": "content", "data": "y"}
+
+data: {"type": "content", "data": "Axis"}
+
+data: {"type": "content", "data": "\":{\""}
+
+data: {"type": "content", "data": "type"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "value"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "name"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "数量"}
+
+data: {"type": "content", "data": "\"}"}
+
+data: {"type": "content", "data": ",\""}
+
+data: {"type": "content", "data": "series"}
+
+data: {"type": "content", "data": "\":["}
+
+data: {"type": "content", "data": "{\""}
+
+data: {"type": "content", "data": "name"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "数量"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "type"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "bar"}
+
+data: {"type": "content", "data": "\",\""}
+
+data: {"type": "content", "data": "data"}
+
+data: {"type": "content", "data": "\":["}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "],\""}
+
+data: {"type": "content", "data": "item"}
+
+data: {"type": "content", "data": "Style"}
+
+data: {"type": "content", "data": "\":{\""}
+
+data: {"type": "content", "data": "color"}
+
+data: {"type": "content", "data": "\":\""}
+
+data: {"type": "content", "data": "#"}
+
+data: {"type": "content", "data": "547"}
+
+data: {"type": "content", "data": "0"}
+
+data: {"type": "content", "data": "c"}
+
+data: {"type": "content", "data": "6"}
+
+data: {"type": "content", "data": "\""}
+
+data: {"type": "content", "data": "}}"}
+
+data: {"type": "content", "data": "]}\n"}
+
+data: {"type": "content", "data": "```\n\n"}
+
+data: {"type": "content", "data": "###"}
+
+data: {"type": "content", "data": " "}
+
+data: {"type": "content", "data": "三"}
+
+data: {"type": "content", "data": "、"}
+
+data: {"type": "content", "data": "结论"}
+
+data: {"type": "content", "data": "总结"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "1"}
+
+data: {"type": "content", "data": "."}
+
+data: {"type": "content", "data": " **"}
+
+data: {"type": "content", "data": "地域"}
+
+data: {"type": "content", "data": "高度"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "**"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "的"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "家公司"}
+
+data: {"type": "content", "data": "全部"}
+
+data: {"type": "content", "data": "集中在"}
+
+data: {"type": "content", "data": "广东省"}
+
+data: {"type": "content", "data": "深圳市"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "呈现"}
+
+data: {"type": "content", "data": "单一"}
+
+data: {"type": "content", "data": "城市"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "特征"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "."}
+
+data: {"type": "content", "data": " **"}
+
+data: {"type": "content", "data": "省级"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "单一"}
+
+data: {"type": "content", "data": "**"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "所有"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "企业"}
+
+data: {"type": "content", "data": "均"}
+
+data: {"type": "content", "data": "位于"}
+
+data: {"type": "content", "data": "广东省"}
+
+data: {"type": "content", "data": "内"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "暂无"}
+
+data: {"type": "content", "data": "其他"}
+
+data: {"type": "content", "data": "省份"}
+
+data: {"type": "content", "data": "的"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "\n"}
+
+data: {"type": "content", "data": "3"}
+
+data: {"type": "content", "data": "."}
+
+data: {"type": "content", "data": " **"}
+
+data: {"type": "content", "data": "样本"}
+
+data: {"type": "content", "data": "规模"}
+
+data: {"type": "content", "data": "有限"}
+
+data: {"type": "content", "data": "**"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "当前"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "仅"}
+
+data: {"type": "content", "data": "包含"}
+
+data: {"type": "content", "data": "2"}
+
+data: {"type": "content", "data": "家"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "企业"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "需要"}
+
+data: {"type": "content", "data": "更多"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "才能"}
+
+data: {"type": "content", "data": "全面"}
+
+data: {"type": "content", "data": "反映"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "的城市"}
+
+data: {"type": "content", "data": "分布"}
+
+data: {"type": "content", "data": "格局"}
+
+data: {"type": "content", "data": "\n\n"}
+
+data: {"type": "content", "data": "注"}
+
+data: {"type": "content", "data": "："}
+
+data: {"type": "content", "data": "基于"}
+
+data: {"type": "content", "data": "当前"}
+
+data: {"type": "content", "data": "有限"}
+
+data: {"type": "content", "data": "的数据"}
+
+data: {"type": "content", "data": "样本"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "环保"}
+
+data: {"type": "content", "data": "板块"}
+
+data: {"type": "content", "data": "公司"}
+
+data: {"type": "content", "data": "显示出"}
+
+data: {"type": "content", "data": "高度"}
+
+data: {"type": "content", "data": "地域"}
+
+data: {"type": "content", "data": "集中"}
+
+data: {"type": "content", "data": "性"}
+
+data: {"type": "content", "data": "，"}
+
+data: {"type": "content", "data": "但"}
+
+data: {"type": "content", "data": "这一"}
+
+data: {"type": "content", "data": "结论"}
+
+data: {"type": "content", "data": "可能"}
+
+data: {"type": "content", "data": "随着"}
+
+data: {"type": "content", "data": "数据"}
+
+data: {"type": "content", "data": "样本"}
+
+data: {"type": "content", "data": "扩大"}
+
+data: {"type": "content", "data": "而"}
+
+data: {"type": "content", "data": "发生变化"}
+
+data: {"type": "content", "data": "。"}
+
+data: {"type": "status", "data": "📊 分析内容生成完成！"}
+
+data: {"type": "done", "data": "[DONE]"}
+

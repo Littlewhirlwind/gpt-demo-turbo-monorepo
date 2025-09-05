@@ -1,0 +1,172 @@
+// import dark theme
+@use 'element-plus/theme-chalk/src/dark/css-vars.scss' as *;
+// @use './element/reset.scss';
+// @import './element/reset.scss';
+$scrollbar-width: 8px;
+$scrollbar-thumb-color: #c1c1c1;
+$scrollbar-track-color: #f1f1f1;
+
+:-webkit-scrollbar {
+  width: $scrollbar-width;
+  height: $scrollbar-width;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $scrollbar-thumb-color;
+  border-radius: 50%;
+}
+
+::-webkit-scrollbar-track {
+  background: $scrollbar-track-color;
+}
+
+/* Firefox 兼容 */
+@supports (scrollbar-color: auto) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: $scrollbar-thumb-color $scrollbar-track-color;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+#app {
+  color: #232d36;
+  width: 100%;
+  height: 100%;
+  font-size: 17px;
+  overflow: hidden;
+}
+* {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.b-r-1 {
+  border-right: 1px solid var(--ad-border-color);
+  box-sizing: border-box;
+}
+.b-b-1 {
+  border-bottom: 1px solid var(--ad-border-color);
+  box-sizing: border-box;
+}
+.b-t-1 {
+  border-top: 1px solid var(--ad-border-color);
+  box-sizing: border-box;
+}
+.b-l-1 {
+  border-left: 1px solid var(--ad-border-color);
+  box-sizing: border-box;
+}
+.b-1 {
+  border: 1px solid var(--ad-border-color);
+  box-sizing: border-box;
+}
+
+//表格底部分页
+.table-footer {
+  display: flex;
+  margin-top: 20px;
+  justify-content: flex-end;
+  align-items: center;
+  .total {
+    margin-right: 30px;
+    font-size: 14px;
+  }
+}
+
+.el-table th.el-table__cell {
+  background-color: #f2f3f5 !important;
+}
+
+.table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+// 数学公式样式 (MathJax)
+.math-inline,
+.math-display {
+  font-family: 'Times New Roman', serif;
+
+  // MathJax SVG 样式增强
+  svg {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+
+  // 向量符号颜色增强
+  .mjx-math .mjx-mrow .mjx-mover {
+    color: #2c5aa0;
+  }
+}
+
+.math-display {
+  margin: 0.8em 0;
+  text-align: center;
+
+  &.math-vector {
+    // 向量公式的特殊样式
+    padding: 0.5em;
+    border-radius: 4px;
+    background-color: rgba(44, 90, 160, 0.05);
+    border-left: 3px solid #2c5aa0;
+  }
+
+  &.math-loading {
+    // 加载状态样式
+    padding: 0.5em;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+    color: #666;
+    font-style: italic;
+    font-size: 0.9em;
+  }
+}
+
+.math-inline {
+  display: inline;
+  vertical-align: baseline;
+
+  &.math-vector {
+    // 行内向量公式的特殊样式
+    padding: 0.1em 0.2em;
+    background-color: rgba(44, 90, 160, 0.08);
+    border-radius: 2px;
+  }
+
+  &.math-loading {
+    // 行内加载状态样式
+    padding: 0.1em 0.3em;
+    background-color: rgba(0, 0, 0, 0.08);
+    border-radius: 2px;
+    color: #666;
+    font-style: italic;
+    font-size: 0.85em;
+  }
+}

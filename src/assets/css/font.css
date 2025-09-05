@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'PangMenZhengDao';
+  src: url(../font/PangMenZhengDao.ttf);
+}
+
+/* @font-face {
+  font-family:
+    PingFang SC,
+    PingFang SC-700;
+  src: url(../font/PingFang_Bold.ttf);
+} */
+/* @font-face {
+  font-family:
+    PingFang SC,
+    PingFang SC-600;
+  src: url(../font/PingFang_ExtraLight.ttf);
+} */
+/* @font-face {
+  font-family:
+    PingFang SC,
+    PingFang SC-800;
+  src: url(../font/PingFang_Heavy.ttf);
+} */
+/* @font-face {
+  font-family:
+    PingFang SC,
+    PingFang SC-300;
+  src: url(../font/PingFang_Light.ttf);
+} */
+@font-face {
+  font-family:
+    'PingFang SC',
+    'PingFang SC-500';
+  src: url(../font/PingFang_Medium.ttf);
+}
+@font-face {
+  font-family:
+    'PingFang SC',
+    'PingFang SC-400';
+  src: url(../font/PingFang_Regular.ttf);
+}
+@font-face {
+  font-family: 'SimSun';
+  src: url('../font/simsun.ttc');
+}
+
+@font-face {
+  font-family: 'Microsoft YaHei';
+  src: url('../font/simhei.ttf');
+}
